@@ -1,0 +1,26 @@
+h1 {
+    font-size: 50px;
+    color: crimson;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+p {
+    font-size: 35px;
+    color: darkviolet;
+    margin-bottom: 50px;
+}
+img {
+    margin-bottom: 50px;
+}
+a {
+    font-size: 20px;
+    color: blue;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+button {
+    margin-top: 50px;
+}
+.output {
+    color: crimson;
+}
